@@ -10,7 +10,7 @@ AWS Certified Solutions Architect with production operations experience at Amazo
 - ☁️ AWS Certified Solutions Architect – Associate
 - 🐧 Learning Linux, Docker, Kubernetes, Terraform, Jenkins, and AWS in depth
 - 📚 Building a public portfolio of practical DevOps projects and documentation
-- 🎯 Goal: Transition into a DevOps / Cloud Operations role through demonstrable skills and real-world projects
+- 🎯 Goal: Build and demonstrate practical expertise in DevOps, Cloud Operations, automation, and production reliability through hands-on projects and continuous learning.
 
 ---
 
@@ -40,7 +40,7 @@ AWS Certified Solutions Architect with production operations experience at Amazo
 
 ## Current Learning Journey
 
-I'm building this GitHub profile as a record of my transition into DevOps. Every repository documents concepts I've learned, projects I've built, and the lessons I've gained along the way.
+This GitHub profile documents my hands-on work in DevOps, Cloud Operations, automation, and software engineering. Each repository represents practical projects, technical concepts, experiments, and lessons gained through building and working with real tools.
 
 ---
 
