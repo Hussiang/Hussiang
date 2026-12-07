@@ -1,63 +1,53 @@
-# Hi, I'm Shaik Gulam Hussian 👋
+# Shaik Gulam Hussian
 
-AWS Certified Solutions Architect with production operations experience at Amazon. I'm transitioning into DevOps by building hands-on projects, documenting my learning, and developing practical skills in cloud infrastructure, automation, containerization, and CI/CD.
+**Associate Cloud Engineer | Cloud Operations | AWS | Linux | Automation**
 
----
+Production Operations Specialist with 4+ years of experience at Amazon, focused on operational troubleshooting, process improvement, and workflow automation. Building practical cloud engineering experience through AWS and Kubernetes projects, Linux labs, and Python automation.
 
-## About Me
+## About
 
-- 💼 Content Operations Specialist at Amazon
-- ☁️ AWS Certified Solutions Architect – Associate
-- 🐧 Learning Linux, Docker, Kubernetes, Terraform, Jenkins, and AWS in depth
-- 📚 Building a public portfolio of practical DevOps projects and documentation
-- 🎯 Goal: Build and demonstrate practical expertise in DevOps, Cloud Operations, automation, and production reliability through hands-on projects and continuous learning.
+- Current role: Content Operations Specialist at Amazon
+- Experience: Production operations, incident investigation, troubleshooting, workflow improvement, and browser-based automation
+- Cloud exposure: AWS EC2, IAM, and CloudWatch through assigned operational activities
+- Hands-on learning: Linux, Docker fundamentals, Kubernetes, Terraform fundamentals, and CI/CD concepts
+- Career focus: Associate Cloud Engineer and Cloud Operations Engineer roles
 
----
+## Skills
 
-## Technical Skills
+- **Cloud:** AWS (EC2, IAM, CloudWatch; project exposure to EKS, ECR, VPC, and load balancing)
+- **Systems:** Linux, command-line troubleshooting, services, permissions, logs
+- **Containers & orchestration:** Docker fundamentals, Kubernetes fundamentals
+- **Automation:** Python, Bash fundamentals, browser automation
+- **Infrastructure as Code:** Terraform fundamentals
+- **Tools:** Git, GitHub, AWS CLI
 
-**Cloud:** AWS (EC2, S3, IAM, VPC, CloudWatch)
+## Projects
 
-**Operating Systems:** Linux
+### Job Application Agent
+Python-based job discovery and tracking application with job filtering, ranking, deduplication, notifications, and a dashboard.
 
-**Containers:** Docker, Kubernetes
+Repository: https://github.com/Hussiang/job-application-agent
 
-**Infrastructure as Code:** Terraform, CloudFormation
+### AWS EKS Deployment — Guided Hands-on Project
+Built and deployed an application to an AWS EKS environment with assistance. Worked with existing Kubernetes manifests and practised ECR integration, IAM access, networking, service exposure, and troubleshooting common pod and connectivity issues.
 
-**CI/CD:** Jenkins
-
-**Languages:** Python, Bash
-
-**Version Control:** Git & GitHub
-
----
+### Operations Workflow Automation
+Contributed to browser-based workflow automation for repetitive operational tasks. Helped define requirements, review AI-assisted code, test behaviour, troubleshoot issues, and refine the workflow. Reported task-time reduction from approximately 5 minutes to 2 minutes in the relevant workflow.
 
 ## Certification
 
-- AWS Certified Solutions Architect – Associate
+- AWS Certified Solutions Architect – Associate (SAA-C03) — previously earned; expired October 26, 2026. Not currently active.
+
+## Education
+
+**B.Tech, Mechanical Engineering** — MVGR College of Engineering, 2021
+
+## Links
+
+- Portfolio: https://hussiang.github.io/hussian-portfolio/
+- LinkedIn: https://www.linkedin.com/in/gulam-hussian
+- GitHub projects: https://github.com/Hussiang
 
 ---
 
-## Current Learning Journey
-
-This GitHub profile documents my hands-on work in DevOps, Cloud Operations, automation, and software engineering. Each repository represents practical projects, technical concepts, experiments, and lessons gained through building and working with real tools.
-
----
-
-## Portfolio Roadmap
-
-- Linux Fundamentals
-- Bash Automation
-- Docker Projects
-- Kubernetes Labs
-- Terraform on AWS
-- Jenkins CI/CD
-- AWS Cloud Projects
-- PSCAP Architecture Documentation
-- DevOps Capstone Project
-
----
-
-## Connect
-
-- LinkedIn *(Coming Soon)*
+This profile distinguishes professional operations experience from guided project work and independent learning. It does not claim production ownership of Kubernetes, Terraform provisioning, or CI/CD pipelines.
