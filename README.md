@@ -1,53 +1,74 @@
 # Shaik Gulam Hussian
 
-**Associate Cloud Engineer | Cloud Operations | AWS | Linux | Automation**
+**Cloud Operations Engineer | Production Support | AWS | Linux | Automation**
 
-Production Operations Specialist with 4+ years of experience at Amazon, focused on operational troubleshooting, process improvement, and workflow automation. Building practical cloud engineering experience through AWS and Kubernetes projects, Linux labs, and Python automation.
+Hyderabad, India
 
-## About
+- LinkedIn: https://www.linkedin.com/in/gulam-hussian
+- GitHub: https://github.com/Hussiang
+- Portfolio: https://hussiang.github.io/hussian-portfolio/
 
-- Current role: Content Operations Specialist at Amazon
-- Experience: Production operations, incident investigation, troubleshooting, workflow improvement, and browser-based automation
-- Cloud exposure: AWS EC2, IAM, and CloudWatch through assigned operational activities
-- Hands-on learning: Linux, Docker fundamentals, Kubernetes, Terraform fundamentals, and CI/CD concepts
-- Career focus: Associate Cloud Engineer and Cloud Operations Engineer roles
+## Professional Summary
 
-## Skills
+Cloud Operations and Production Support professional with 4+ years of experience at Amazon, specializing in operational troubleshooting, production workflow management, automation and process optimization. Experienced in investigating production issues, analysing operational data, and supporting AWS environments through EC2, IAM, CloudWatch and AWS CLI. Hands-on with Linux troubleshooting and system resource utilization checks. Complementary project experience includes an AWS EKS application deployment and a Python-based job discovery and tracking application.
 
-- **Cloud:** AWS (EC2, IAM, CloudWatch; project exposure to EKS, ECR, VPC, and load balancing)
-- **Systems:** Linux, command-line troubleshooting, services, permissions, logs
-- **Containers & orchestration:** Docker fundamentals, Kubernetes fundamentals
-- **Automation:** Python, Bash fundamentals, browser automation
-- **Infrastructure as Code:** Terraform fundamentals
-- **Tools:** Git, GitHub, AWS CLI
+## Professional Experience
 
-## Projects
+### Amazon — Content Operations Specialist
+**July 2022 – Present | Hyderabad, India**
+
+- Support production operations across Amazon Product Support workflows, investigating discrepancies and coordinating resolution with relevant teams.
+- Use AWS Management Console and AWS CLI for assigned operational activities involving EC2 resource inspection, IAM-related changes and CloudWatch log review.
+- Investigate system and workflow issues using operational data, logs, process documentation, JIRA and internal ticketing tools.
+- Contribute to browser-based workflow automation using JavaScript and Tampermonkey; review AI-assisted code, validate behaviour and refine requirements.
+- Reduced estimated individual ticket-processing time from approximately 5 minutes to 2 minutes in a relevant workflow; a broader workflow was reduced from approximately 8 hours to 3 hours.
+- Use SQL-assisted analysis, Excel validation and Amazon QuickSight reporting to identify operational gaps and support process decisions.
+
+## Technical Projects
+
+### AWS EKS Application Deployment
+**AWS | Amazon EKS | Amazon ECR | Kubernetes**
+
+*Guided hands-on project*
+
+- Created an Amazon EKS cluster using the AWS Management Console and AWS CLI with guidance.
+- Deployed an application by modifying existing Kubernetes manifests and working with Pods, Deployments and Services.
+- Worked through ECR image integration, IAM access issues and Kubernetes Service connectivity.
+- Investigated Pods in Pending and CrashLoopBackOff states.
+- Exposed the application through a Kubernetes Service and AWS Load Balancer and verified accessibility.
 
 ### Job Application Agent
-Python-based job discovery and tracking application with job filtering, ranking, deduplication, notifications, and a dashboard.
+**Python | APIs | YAML | Git | GitHub Actions | Pytest**
 
 Repository: https://github.com/Hussiang/job-application-agent
 
-### AWS EKS Deployment — Guided Hands-on Project
-Built and deployed an application to an AWS EKS environment with assistance. Worked with existing Kubernetes manifests and practised ECR integration, IAM access, networking, service exposure, and troubleshooting common pod and connectivity issues.
+- Developed a Python application for job discovery, relevance filtering, scoring, ranking and application tracking.
+- Integrated job-source APIs and implemented duplicate detection and job freshness handling.
+- Used YAML configuration for candidate preferences, role targeting and scoring criteria.
+- Implemented Telegram notifications and scheduled discovery through GitHub Actions.
+- Organised application logic into modules and added automated tests and technical documentation.
 
-### Operations Workflow Automation
-Contributed to browser-based workflow automation for repetitive operational tasks. Helped define requirements, review AI-assisted code, test behaviour, troubleshoot issues, and refine the workflow. Reported task-time reduction from approximately 5 minutes to 2 minutes in the relevant workflow.
+## Technical Skills
+
+- **Cloud operations:** AWS Management Console, AWS CLI, EC2, IAM, CloudWatch
+- **AWS project exposure:** EKS, ECR, VPC fundamentals, Kubernetes service exposure and AWS Load Balancer
+- **Operating systems:** Linux, Ubuntu; process, service and log troubleshooting; CPU, memory and disk utilization checks; Windows 10/11 troubleshooting
+- **Containers and orchestration:** Docker fundamentals; Kubernetes Pods, Deployments and Services
+- **Infrastructure and CI/CD:** Terraform fundamentals, Git, GitHub Actions; Jenkins concepts
+- **Programming and automation:** Python, Bash, JavaScript, Tampermonkey
+- **Data and reporting:** SQL, Microsoft Excel, Amazon QuickSight
+- **Operations:** Production support, incident investigation, log analysis, resource utilization checks, ticket handling and process improvement
 
 ## Certification
 
-- AWS Certified Solutions Architect – Associate (SAA-C03) — previously earned; expired October 26, 2026. Not currently active.
+**AWS Certified Solutions Architect – Associate (SAA-C03)**  
+Previously earned; expired in 2026. Not currently active.
 
 ## Education
 
-**B.Tech, Mechanical Engineering** — MVGR College of Engineering, 2021
-
-## Links
-
-- Portfolio: https://hussiang.github.io/hussian-portfolio/
-- LinkedIn: https://www.linkedin.com/in/gulam-hussian
-- GitHub projects: https://github.com/Hussiang
+**Bachelor of Technology — Mechanical Engineering**  
+MVGR College of Engineering | 2021
 
 ---
 
-This profile distinguishes professional operations experience from guided project work and independent learning. It does not claim production ownership of Kubernetes, Terraform provisioning, or CI/CD pipelines.
+This profile distinguishes professional production-operations experience from guided cloud project work and foundational technical knowledge. It does not claim production ownership of Kubernetes, Terraform provisioning, Jenkins pipelines, Windows Server administration or ServiceNow.
