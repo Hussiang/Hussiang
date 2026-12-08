@@ -19,8 +19,7 @@ Cloud Operations and Production Support professional with 4+ years of experience
 
 - Support production operations across Amazon Product Support workflows, investigating discrepancies and coordinating resolution with relevant teams.
 - Use AWS Management Console and AWS CLI for assigned operational activities involving EC2 resource inspection, IAM-related changes and CloudWatch log review.
-- Investigate system and workflow issues using operational data, logs, process documentation and internal ticketing tools.
-- Perform Linux and system troubleshooting, including process, service, log and CPU, memory and disk utilization checks.
+- Investigate system and workflow issues using operational data, logs, process documentation, JIRA and internal ticketing tools.
 - Contribute to browser-based workflow automation using JavaScript and Tampermonkey; review AI-assisted code, validate behaviour and refine requirements.
 - Reduced estimated individual ticket-processing time from approximately 5 minutes to 2 minutes in a relevant workflow; a broader workflow was reduced from approximately 8 hours to 3 hours.
 - Use SQL-assisted analysis, Excel validation and Amazon QuickSight reporting to identify operational gaps and support process decisions.
@@ -53,7 +52,7 @@ Repository: https://github.com/Hussiang/job-application-agent
 
 - **Cloud operations:** AWS Management Console, AWS CLI, EC2, IAM, CloudWatch
 - **AWS project exposure:** EKS, ECR, VPC fundamentals, Kubernetes service exposure and AWS Load Balancer
-- **Operating systems:** Linux, Ubuntu; Windows 10/11 troubleshooting
+- **Operating systems:** Linux, Ubuntu; process, service and log troubleshooting; CPU, memory and disk utilization checks; Windows 10/11 troubleshooting
 - **Containers and orchestration:** Docker fundamentals; Kubernetes Pods, Deployments and Services
 - **Infrastructure and CI/CD:** Terraform fundamentals, Git, GitHub Actions; Jenkins concepts
 - **Programming and automation:** Python, Bash, JavaScript, Tampermonkey
